@@ -1,0 +1,616 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Penjelasan Kisi-Kisi PJOK — PSAS Kelas 7</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFF6DE; --bg2:#FFEFC2; --card:#FFFFFF; --ink:#22304A; --muted:#5B6B84;
+  --line:#F0D9A0; --teal:#0E9F8A; --teal-d:#0B7E6D; --orange:#FF7A29; --yellow:#FFC531;
+  --coral:#FF5D5D; --sky:#2D9CDB; --pink:#E85D9E; --green:#3BB273; --navy:#22304A;
+  --shadow:0 6px 0 rgba(34,48,74,.14);
+  --good:#E6F7EE;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#141D2E; --bg2:#1B2942; --card:#22304A; --ink:#F4F7FF; --muted:#B9C6DD;
+    --line:#3A4E73; --shadow:0 6px 0 rgba(0,0,0,.35); --good:#173D2A;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Nunito',system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.6}
+h1,h2,h3,.baloo{font-family:'Baloo 2',system-ui,sans-serif;line-height:1.2;margin:0}
+button{font-family:inherit;cursor:pointer}
+.wrap{max-width:1020px;margin:0 auto;padding:18px 16px 56px}
+.hero{background:var(--navy);color:#fff;border-radius:28px;padding:28px 22px 24px;position:relative;overflow:hidden}
+@media (prefers-color-scheme: dark){.hero{background:#0D1524;border:2px solid var(--line)}}
+.hero .badge{display:inline-block;background:var(--yellow);color:#22304A;font-weight:900;font-size:13px;letter-spacing:.06em;padding:7px 14px;border-radius:999px;text-transform:uppercase}
+.hero h1{font-size:clamp(30px,6vw,46px);margin:14px 0 8px;font-weight:800}
+.hero h1 .hl{color:var(--yellow)}
+.hero p{margin:0;max-width:640px;color:#DCE6F7;font-size:17px}
+.hero-deco{position:absolute;right:14px;top:14px;font-size:44px;opacity:.9}
+.infobar{margin-top:20px;background:rgba(255,255,255,.12);border-radius:18px;padding:14px 16px;display:flex;flex-wrap:wrap;gap:8px 22px;font-weight:800;font-size:15px}
+.infobar span b{color:var(--yellow)}
+.progress-wrap{margin-top:16px;background:rgba(255,255,255,.12);border-radius:18px;padding:14px 16px}
+.progress-wrap .total{font-family:'Baloo 2';font-size:20px;font-weight:800}
+.progress-wrap .total span{color:var(--yellow)}
+.progress{height:16px;background:rgba(255,255,255,.22);border-radius:999px;overflow:hidden;margin-top:10px}
+.progress i{display:block;height:100%;width:0%;background:var(--yellow);border-radius:999px;transition:width .5s ease}
+.howto{margin-top:14px;font-size:14.5px;color:#BFD0EC}
+.map-title{margin:30px 4px 6px;font-size:26px}
+.map-sub{margin:0 4px 16px;color:var(--muted)}
+.map{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.mcard{background:var(--card);border:3px solid var(--line);border-radius:24px;padding:20px;text-align:left;width:100%;box-shadow:var(--shadow);color:var(--ink);min-height:44px;transition:transform .15s ease}
+.mcard:active{transform:scale(.98)}
+.mcard:hover{transform:translateY(-3px)}
+.mcard .num{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:16px;font-family:'Baloo 2';font-weight:800;font-size:24px;color:#fff;margin-bottom:10px}
+.mcard h3{font-size:21px;margin-bottom:4px}
+.mcard p{margin:0;color:var(--muted);font-size:15px}
+.mcard .foot{margin-top:14px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.mcard .readtag{font-weight:900;font-size:14px;padding:8px 14px;border-radius:999px;background:var(--good);color:var(--teal-d);border:2px solid var(--teal)}
+.mcard .openbtn{font-weight:900;font-size:14px;padding:10px 16px;border-radius:999px;color:#fff;min-height:44px;display:inline-flex;align-items:center}
+.c1{background:#FF5D5D}.c2{background:#0E9F8A}.c3{background:#F39C2C}.c4{background:#3BB273}.c5{background:#2D9CDB}.c6{background:#E85D9E}
+.finish-cta{margin-top:22px;width:100%;background:var(--teal);color:#fff;border:none;border-radius:20px;padding:18px;font-family:'Baloo 2';font-size:20px;font-weight:800;min-height:56px;box-shadow:var(--shadow)}
+.finish-cta:disabled{background:var(--line);color:var(--muted);cursor:not-allowed;box-shadow:none}
+.topic{display:none}
+.topic.open{display:block}
+.panel{background:var(--card);border:3px solid var(--line);border-radius:24px;padding:22px;box-shadow:var(--shadow);margin-bottom:16px}
+.backbtn{background:var(--card);border:3px solid var(--line);color:var(--ink);border-radius:999px;padding:10px 18px;font-weight:900;min-height:48px;font-size:15px;margin-bottom:14px}
+.mhead{display:flex;gap:14px;align-items:flex-start;margin-bottom:16px}
+.mhead .num{flex:0 0 auto;width:56px;height:56px;border-radius:18px;display:flex;align-items:center;justify-content:center;font-family:'Baloo 2';font-weight:800;font-size:26px;color:#fff}
+.mhead h2{font-size:clamp(24px,5vw,32px)}
+.mhead p{margin:2px 0 0;color:var(--muted)}
+.explain{font-size:17px}
+.explain p{margin:0 0 12px}
+.explain strong{color:var(--navy)}
+@media (prefers-color-scheme: dark){.explain strong{color:#fff}}
+.keybox{background:var(--bg2);border:3px dashed var(--yellow);border-radius:20px;padding:18px;margin:18px 0}
+.keybox h3{font-size:19px;margin-bottom:8px}
+.keybox ul{margin:0;padding-left:20px}
+.keybox li{margin:6px 0}
+h3.sec{font-size:21px;margin:22px 0 10px}
+.flipgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:6px 0 4px}
+.flash{perspective:900px;min-height:170px}
+.flash-inner{position:relative;width:100%;height:100%;min-height:170px;transition:transform .55s;transform-style:preserve-3d;cursor:pointer}
+.flash.flipped .flash-inner{transform:rotateY(180deg)}
+.flash-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;border:3px solid var(--line)}
+.flash-front{background:var(--sky);color:#fff}
+.flash-back{background:var(--yellow);color:#22304A;transform:rotateY(180deg)}
+.flash-face .big{font-family:'Baloo 2';font-size:22px;font-weight:800;line-height:1.25}
+.flash-face small{opacity:.85;font-weight:800;margin-top:8px}
+.tap-hint{text-align:center;color:var(--muted);font-size:14px;font-weight:800;margin:8px 0 4px}
+details{border:3px solid var(--line);border-radius:18px;padding:14px 18px;margin:10px 0;background:var(--bg)}
+details summary{font-family:'Baloo 2';font-weight:800;font-size:18px;cursor:pointer;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:" ▾";color:var(--teal-d)}
+details[open ] summary::after{content:" ▴"}
+details p,details ul{margin:10px 0 4px}
+details ul{padding-left:20px}
+details li{margin:5px 0}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:10px 0}
+.colbox{border:3px solid var(--line);border-radius:20px;padding:16px 18px;background:var(--bg)}
+.colbox h4{margin:0 0 8px;font-family:'Baloo 2';font-size:19px}
+.colbox ul{margin:0;padding-left:20px}
+.colbox li{margin:5px 0}
+.colbox .tag{display:inline-block;font-weight:900;font-size:13px;padding:4px 10px;border-radius:999px;color:#fff;margin-bottom:8px}
+.flow{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch;justify-content:center;margin:14px 0}
+.flow-step{flex:1 1 150px;text-align:center;border:3px solid var(--line);border-radius:18px;padding:16px 10px;background:var(--bg);cursor:pointer;min-height:44px}
+.flow-step .emoji{font-size:34px}
+.flow-step .t{font-family:'Baloo 2';font-weight:800;font-size:19px}
+.flow-step .d{font-size:14px;color:var(--muted);font-weight:700}
+.flow-step.sel{border-color:var(--teal);background:var(--good)}
+.flow-arrow{align-self:center;font-size:26px;font-weight:900;color:var(--teal)}
+.flow-note{border:3px solid var(--teal);background:var(--good);border-radius:18px;padding:14px 18px;font-weight:700;min-height:56px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:step}
+.steps li{border:3px solid var(--line);border-radius:16px;padding:12px 16px 12px 58px;position:relative;background:var(--bg);cursor:pointer}
+.steps li::before{counter-increment:step;content:counter(step);position:absolute;left:12px;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;background:var(--teal);color:#fff;font-family:'Baloo 2';font-weight:800;display:flex;align-items:center;justify-content:center;font-size:18px}
+.steps li .why{display:none;color:var(--muted);font-size:15px;margin-top:4px}
+.steps li.open .why{display:block}
+.steps li.open{border-color:var(--teal);background:var(--good)}
+.mapcenter{text-align:center;font-family:'Baloo 2';font-size:22px;font-weight:800;background:var(--teal);color:#fff;border-radius:18px;padding:16px;margin-bottom:14px}
+.branches{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.branch{min-height:64px;border-radius:18px;border:3px solid var(--line);background:var(--bg);color:var(--ink);font-weight:900;font-size:16px;padding:12px}
+.branch.sel{border-color:var(--teal);background:var(--good)}
+.branch-note{border:3px solid var(--teal);background:var(--good);border-radius:18px;padding:14px 18px;font-weight:700;min-height:56px;margin-top:14px}
+.btn{border:none;border-radius:16px;padding:14px 22px;font-weight:900;font-size:16px;min-height:52px;color:#fff;background:var(--teal);box-shadow:0 4px 0 rgba(0,0,0,.18)}
+.btn:active{transform:translateY(2px);box-shadow:none}
+.btn.orange{background:var(--orange)}.btn.navy{background:var(--navy)}
+.btn.ghost{background:var(--card);color:var(--ink);border:3px solid var(--line);box-shadow:none}
+.btnrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btnrow.center{justify-content:center}
+.markdone{width:100%;background:var(--green);color:#fff;border:none;border-radius:20px;padding:16px;font-family:'Baloo 2';font-size:19px;font-weight:800;min-height:56px;box-shadow:var(--shadow);margin-top:8px}
+.markdone.done{background:var(--line);color:var(--muted);box-shadow:none}
+.checklist{list-style:none;margin:0;padding:0;display:grid;gap:10px;text-align:left}
+.checklist li{background:var(--card);border:3px solid var(--line);border-radius:16px;padding:14px 16px;font-weight:800;display:flex;gap:12px;align-items:center;min-height:52px}
+.checklist .ck{flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:var(--good);color:var(--teal-d);display:flex;align-items:center;justify-content:center;font-size:18px}
+.checklist .ck.no{background:var(--bg2);color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:14px;margin-top:28px;font-weight:700}
+.hidden{display:none !important}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ============ BERANDA ============ -->
+  <div id="home">
+    <div class="hero">
+      <div class="hero-deco" aria-hidden="true">⚽</div>
+      <span class="badge">Kisi-Kisi • Kelas 7</span>
+      <h1>Penjelasan Kisi-Kisi:<br><span class="hl">PJOK PSAS</span> 💪</h1>
+      <p>Ini penjelasan lengkap semua materi ujian — <strong>bukan kuis, bukan soal</strong>. Ketuk tiap topik, baca penjelasannya pelan-pelan, dan ketuk kartu-kartunya untuk melihat contoh. Kalau sudah paham, tandai sudah dibaca.</p>
+      <div class="infobar">
+        <span>⏱️ <b>60 menit</b></span>
+        <span>📝 <b>45 pilihan ganda + 5 esai</b></span>
+        <span>🏫 <b>Kelas VII A–D</b></span>
+      </div>
+      <div class="progress-wrap">
+        <div class="total">📖 Topik sudah dibaca: <span id="readCount">0</span> / 5</div>
+        <div class="progress" aria-hidden="true"><i id="progressFill"></i></div>
+      </div>
+      <p class="howto">Cara pakai: pilih topik di bawah 👇 → baca penjelasannya → ketuk kartu &amp; contohnya → tekan “Sudah Kubaca ✓” kalau sudah paham.</p>
+    </div>
+
+    <h2 class="map-title baloo">🗺️ 5 Topik yang Akan Keluar di Ujian</h2>
+    <p class="map-sub">Urutannya sama seperti di kisi-kisi. Boleh dibaca dari topik mana saja! Topik 1 porsinya paling besar.</p>
+    <div class="map" id="mapGrid"></div>
+
+    <button class="finish-cta" id="finishBtn" disabled>🏆 Lihat Checklist &amp; Tips Belajar</button>
+    <p class="tap-hint" id="finishHint" style="margin-top:10px">Baca semua 5 topik dulu untuk membuka checklist akhirnya ya! (0/5)</p>
+  </div>
+
+  <!-- ============ TOPIK 1 ============ -->
+  <section class="topic" id="t1">
+    <button class="backbtn" data-back>⬅ Kembali ke Daftar Topik</button>
+    <div class="panel">
+      <div class="mhead"><div class="num c1">1</div><div><h2>Keterampilan Gerak</h2><p>Konsep, gerak dasar, aspek, dan analisis gerak — porsi terbesar di ujian.</p></div></div>
+
+      <div class="explain">
+        <p><strong>Keterampilan gerak</strong> adalah kemampuan melakukan suatu gerakan dengan <strong>efektif dan efisien</strong> untuk mencapai tujuan tertentu. Efektif artinya gerakannya berhasil mencapai tujuan; efisien artinya dilakukan dengan tenaga dan cara yang tidak berlebih.</p>
+        <p>Semua gerakan kita bisa dikelompokkan menjadi tiga jenis. Ketuk kartunya di bawah untuk melihat contoh masing-masing!</p>
+      </div>
+
+      <h3 class="sec">🃏 Tiga Jenis Gerak — Ketuk untuk Membalik!</h3>
+      <div class="flipgrid">
+        <div class="flash" role="button" tabindex="0" aria-label="Kartu: Gerak lokomotor">
+          <div class="flash-inner">
+            <div class="flash-face flash-front"><div class="big">🚶 Gerak Lokomotor</div><small>Ketuk untuk melihat penjelasannya</small></div>
+            <div class="flash-face flash-back"><div class="big">Gerak yang berpindah tempat — berjalan, berlari, melompat 🏃</div><small>Ketuk lagi untuk membalik</small></div>
+          </div>
+        </div>
+        <div class="flash" role="button" tabindex="0" aria-label="Kartu: Gerak non-lokomotor">
+          <div class="flash-inner">
+            <div class="flash-face flash-front"><div class="big">🧘 Gerak Non-Lokomotor</div><small>Ketuk untuk melihat penjelasannya</small></div>
+            <div class="flash-face flash-back"><div class="big">Gerak yang dilakukan di tempat, tanpa berpindah — menekuk, memutar, mengayun, meliukkan badan 🤸</div><small>Ketuk lagi untuk membalik</small></div>
+          </div>
+        </div>
+        <div class="flash" role="button" tabindex="0" aria-label="Kartu: Gerak manipulatif">
+          <div class="flash-inner">
+            <div class="flash-face flash-front"><div class="big">⚽ Gerak Manipulatif</div><small>Ketuk untuk melihat penjelasannya</small></div>
+            <div class="flash-face flash-back"><div class="big">Gerak yang mengendalikan objek — melempar, menangkap, menendang bola 🎯</div><small>Ketuk lagi untuk membalik</small></div>
+          </div>
+        </div>
+      </div>
+      <p class="tap-hint">Cara mengingatnya: <strong>lokomotor = pindah tempat</strong>, <strong>non-lokomotor = di tempat</strong>, <strong>manipulatif = main dengan benda</strong>.</p>
+
+      <h3 class="sec">🧠 Tiga Aspek Keterampilan Gerak — Ketuk!</h3>
+      <div class="branches">
+        <button type="button" class="branch" data-branch="💪 Aspek fisik / motorik — kemampuan tubuhnya: kekuatan, kecepatan, dan kelincahan. Contoh: berlari cepat karena kakinya kuat.">💪 Fisik / Motorik</button>
+        <button type="button" class="branch" data-branch="🧠 Aspek kognitif — pemahamannya: mengerti konsep, aturan, dan strategi permainan. Contoh: tahu kapan harus mengumpan.">🧠 Kognitif</button>
+        <button type="button" class="branch" data-branch="🤝 Aspek afektif — sikapnya: sportivitas dan kerja sama. Contoh: berjabat tangan dengan lawan setelah bertanding dan membantu teman satu tim.">🤝 Afektif</button>
+      </div>
+      <div class="branch-note">👆 Ketuk salah satu aspek di atas untuk melihat penjelasannya beserta contoh perilakunya.</div>
+
+      <details>
+        <summary>🪜 Gerak Dasar vs Gerak Spesifik — Apa Bedanya?</summary>
+        <ul>
+          <li><strong>Gerak dasar</strong> — gerakan umum yang <strong>belum dikaitkan dengan cabang olahraga tertentu</strong>. Contoh: melompat, berjalan, memantulkan bola.</li>
+          <li><strong>Gerak spesifik</strong> — gerakan yang <strong>sudah disesuaikan dengan teknik dan aturan cabang olahraga</strong>. Contoh: gerak dasar melompat menjadi <strong>lompat jauh gaya jongkok</strong>, gerak dasar berjalan menjadi <strong>kuda-kuda pencak silat</strong>, gerak dasar memantulkan bola menjadi <strong>dribbling bola basket</strong>.</li>
+        </ul>
+        <p>Jadi gerak spesifik itu gerak dasar yang sudah "dipakai" untuk satu cabang olahraga tertentu.</p>
+      </details>
+
+      <details>
+        <summary>📈 Urutan Mempelajari Keterampilan Gerak</summary>
+        <p>Belajar gerak itu bertahap, tidak bisa langsung lompat ke yang sulit:</p>
+        <ol style="padding-left:22px;margin:8px 0">
+          <li><strong>Gerak dasar</strong> dulu — kuasai gerakan umumnya.</li>
+          <li><strong>Gerak kombinasi</strong> — gabungkan beberapa gerak dasar.</li>
+          <li><strong>Gerak spesifik</strong> — terapkan sesuai teknik cabang olahraga.</li>
+        </ol>
+      </details>
+
+      <h3 class="sec">🔍 Analisis Gerak &amp; Fase Lompat Jauh — Ketuk Tiap Fase!</h3>
+      <div class="explain">
+        <p><strong>Menganalisis keterampilan gerak</strong> artinya mengamati gerakan orang lain (atau gerakan sendiri) untuk menemukan kesalahannya, lalu memperbaikinya. Langkah pertamanya selalu sama: <strong>mengamati dan mengidentifikasi tahapan / fase gerakan</strong>. Manfaatnya: kesalahan bisa diperbaiki dan kualitas gerakan meningkat.</p>
+      </div>
+      <ol class="steps">
+        <li>Awalan — berlari ancang-ancang untuk mengumpulkan kecepatan<span class="why">Tanpa awalan yang cukup cepat, lompatan tidak akan jauh.</span></li>
+        <li>Tolakan — menjejak kuat dengan satu kaki di papan tolakan<span class="why">Tolakan yang kuat mengangkat badan ke udara.</span></li>
+        <li>Melayang — badan berada di udara dengan posisi jongkok<span class="why">Saat melayang, kaki ditekuk seperti posisi jongkok — itulah ciri gaya jongkok.</span></li>
+        <li>Mendarat — kedua kaki mendarat di bak pasir, badan condong ke depan<span class="why">Mendarat dengan kedua kaki dan badan condong ke depan supaya tidak jatuh ke belakang.</span></li>
+      </ol>
+      <details>
+        <summary>⚠️ Contoh Kesalahan yang Sering Terjadi: Passing Sepak Bola</summary>
+        <p>Kesalahan yang sering terjadi pada passing sepak bola adalah <strong>perkenaan kaki dengan bola tidak tepat</strong>, sehingga arah bola melenceng dari sasaran. Itulah gunanya analisis gerak: setelah tahu letak kesalahannya, passing berikutnya bisa diperbaiki.</p>
+      </details>
+
+      <div class="keybox"><h3>📌 Ingat Ini!</h3><ul>
+        <li>Keterampilan gerak = gerakan yang efektif dan efisien untuk mencapai tujuan tertentu.</li>
+        <li>Lokomotor berpindah tempat (berjalan, berlari, melompat) • non-lokomotor di tempat (menekuk, memutar, mengayun, meliuk) • manipulatif mengendalikan objek (melempar, menangkap, menendang).</li>
+        <li>Aspek gerak: fisik/motorik (kekuatan, kecepatan, kelincahan) • kognitif (konsep, aturan, strategi) • afektif (sportivitas, kerja sama).</li>
+        <li>Gerak dasar belum terkait cabang olahraga; gerak spesifik sudah disesuaikan dengan teknik cabang olahraga.</li>
+        <li>Urutan belajar: gerak dasar → gerak kombinasi → gerak spesifik.</li>
+        <li>Fase lompat jauh gaya jongkok: awalan – tolakan – melayang – mendarat.</li>
+        <li>Analisis gerak dimulai dari mengamati dan mengidentifikasi fase gerakan.</li>
+      </ul></div>
+
+      <button class="markdone" data-mark="1">✅ Tandai Sudah Kubaca — Topik 1</button>
+      <div class="btnrow"><button class="btn ghost" data-back>⬅ Daftar Topik</button><button class="btn" data-next="2">Topik Berikutnya ▶</button></div>
+    </div>
+  </section>
+
+  <!-- ============ TOPIK 2 ============ -->
+  <section class="topic" id="t2">
+    <button class="backbtn" data-back>⬅ Kembali ke Daftar Topik</button>
+    <div class="panel">
+      <div class="mhead"><div class="num c2">2</div><div><h2>Sepak Bola</h2><p>Teknik dasar dan aturan permainan yang paling banyak dimainkan.</p></div></div>
+
+      <div class="explain">
+        <p>Sepak bola dimainkan oleh <strong>11 orang dalam satu tim</strong> di lapangan. Ada empat teknik dasar yang harus dikuasai — ketuk kartunya untuk melihat apa arti masing-masing!</p>
+      </div>
+
+      <h3 class="sec">🃏 Empat Teknik Dasar Sepak Bola — Ketuk untuk Membalik!</h3>
+      <div class="flipgrid">
+        <div class="flash" role="button" tabindex="0" aria-label="Kartu: Passing">
+          <div class="flash-inner">
+            <div class="flash-face flash-front"><div class="big">⚽ Passing</div><small>Ketuk untuk melihat penjelasannya</small></div>
+            <div class="flash-face flash-back"><div class="big">Mengumpan bola ke teman satu tim — passing yang akurat sebaiknya dilakukan dengan kaki bagian dalam 🎯</div><small>Ketuk lagi untuk membalik</small></div>
+          </div>
+        </div>
+        <div class="flash" role="button" tabindex="0" aria-label="Kartu: Stopping">
+          <div class="flash-inner">
+            <div class="flash-face flash-front"><div class="big">✋ Stopping</div><small>Ketuk untuk melihat penjelasannya</small></div>
+            <div class="flash-face flash-back"><div class="big">Menghentikan bola yang datang supaya bisa dikuasai 🛑</div><small>Ketuk lagi untuk membalik</small></div>
+          </div>
+        </div>
+        <div class="flash" role="button" tabindex="0" aria-label="Kartu: Dribbling">
+          <div class="flash-inner">
+            <div class="flash-face flash-front"><div class="big">🏃 Dribbling</div><small>Ketuk untuk melihat penjelasannya</small></div>
+            <div class="flash-face flash-back"><div class="big">Menggiring bola sambil berlari melewati lawan 💨</div><small>Ketuk lagi untuk membalik</small></div>
+          </div>
+        </div>
+        <div class="flash" role="button" tabindex="0" aria-label="Kartu: Shooting">
+          <div class="flash-inner">
+            <div class="flash-face flash-front"><div class="big">🥅 Shooting</div><small>Ketuk untuk melihat penjelasannya</small></div>
+            <div class="flash-face flash-back"><div class="big">Menembak bola ke arah gawang untuk mencetak gol 🔥</div><small>Ketuk lagi untuk membalik</small></div>
+          </div>
+        </div>
+      </div>
+      <p class="tap-hint">Urutan saat bermain seringnya: <strong>stopping → dribbling → passing / shooting</strong>.</p>
+
+      <div class="keybox"><h3>📌 Ingat Ini!</h3><ul>
+        <li>Passing = mengumpan • stopping = menghentikan bola • dribbling = menggiring bola • shooting = menembak ke gawang.</li>
+        <li>Passing yang akurat sebaiknya dilakukan dengan <strong>kaki bagian dalam</strong>.</li>
+        <li>Jumlah pemain sepak bola dalam satu tim: <strong>11 orang</strong>.</li>
+      </ul></div>
+
+      <button class="markdone" data-mark="2">✅ Tandai Sudah Kubaca — Topik 2</button>
+      <div class="btnrow"><button class="btn ghost" data-back>⬅ Daftar Topik</button><button class="btn" data-next="3">Topik Berikutnya ▶</button></div>
+    </div>
+  </section>
+
+  <!-- ============ TOPIK 3 ============ -->
+  <section class="topic" id="t3">
+    <button class="backbtn" data-back>⬅ Kembali ke Daftar Topik</button>
+    <div class="panel">
+      <div class="mhead"><div class="num c3">3</div><div><h2>Bola Voli</h2><p>Teknik dasar dan aturan permainan bola voli.</p></div></div>
+
+      <div class="explain">
+        <p>Bola voli dimainkan oleh <strong>6 orang dalam satu tim</strong>. Satu set dimenangkan oleh tim yang lebih dulu mencapai <strong>25 poin</strong>. Dua teknik dasar yang penting untuk dipahami ada di kartu di bawah — ketuk untuk membaliknya!</p>
+      </div>
+
+      <h3 class="sec">🃏 Dua Teknik Dasar Bola Voli — Ketuk untuk Membalik!</h3>
+      <div class="flipgrid">
+        <div class="flash" role="button" tabindex="0" aria-label="Kartu: Passing atas">
+          <div class="flash-inner">
+            <div class="flash-face flash-front"><div class="big">🤲 Passing Atas</div><small>Ketuk untuk melihat penjelasannya</small></div>
+            <div class="flash-face flash-back"><div class="big">Mengumpan bola dengan jari-jari tangan, biasanya untuk mengoper ke teman yang akan melakukan smash ☝️</div><small>Ketuk lagi untuk membalik</small></div>
+          </div>
+        </div>
+        <div class="flash" role="button" tabindex="0" aria-label="Kartu: Smash">
+          <div class="flash-inner">
+            <div class="flash-face flash-front"><div class="big">💥 Smash</div><small>Ketuk untuk melihat penjelasannya</small></div>
+            <div class="flash-face flash-back"><div class="big">Pukulan keras ke arah lapangan lawan supaya bola sulit dikembalikan 🔥</div><small>Ketuk lagi untuk membalik</small></div>
+          </div>
+        </div>
+      </div>
+      <p class="tap-hint">Pola mainnya: <strong>passing atas untuk mengumpan → smash untuk menyerang</strong>.</p>
+
+      <div class="keybox"><h3>📌 Ingat Ini!</h3><ul>
+        <li>Passing atas dilakukan dengan <strong>jari-jari tangan</strong>.</li>
+        <li>Smash adalah <strong>pukulan keras ke lapangan lawan</strong>.</li>
+        <li>Jumlah pemain bola voli dalam satu tim: <strong>6 orang</strong>.</li>
+        <li>Poin untuk memenangkan satu set: <strong>25 poin</strong>.</li>
+      </ul></div>
+
+      <button class="markdone" data-mark="3">✅ Tandai Sudah Kubaca — Topik 3</button>
+      <div class="btnrow"><button class="btn ghost" data-back>⬅ Daftar Topik</button><button class="btn" data-next="4">Topik Berikutnya ▶</button></div>
+    </div>
+  </section>
+
+  <!-- ============ TOPIK 4 ============ -->
+  <section class="topic" id="t4">
+    <button class="backbtn" data-back>⬅ Kembali ke Daftar Topik</button>
+    <div class="panel">
+      <div class="mhead"><div class="num c4">4</div><div><h2>Bola Basket</h2><p>Teknik operan, lay-up, dan aturan permainan bola basket.</p></div></div>
+
+      <div class="explain">
+        <p>Bola basket dimainkan oleh <strong>5 orang dalam satu tim</strong> di lapangan. Teknik operan (passing) ada tiga macam — ketuk masing-masing untuk melihat bedanya!</p>
+      </div>
+
+      <h3 class="sec">🏀 Tiga Teknik Operan — Ketuk!</h3>
+      <div class="branches">
+        <button type="button" class="branch" data-branch="🤲 Chest pass — operan dengan kedua tangan dari depan dada, langsung ke arah teman. Operan yang paling cepat dan paling sering dipakai.">🤲 Chest Pass</button>
+        <button type="button" class="branch" data-branch="⛹️ Bounce pass — operan yang memantulkan bola ke lantai terlebih dahulu sebelum sampai ke teman. Berguna saat ada lawan yang menghalangi di depan.">⛹️ Bounce Pass</button>
+        <button type="button" class="branch" data-branch="🙌 Overhead pass — operan dari atas kepala dengan kedua tangan, biasanya untuk mengoper jauh melewati lawan.">🙌 Overhead Pass</button>
+      </div>
+      <div class="branch-note">👆 Ketuk salah satu teknik operan di atas untuk melihat penjelasannya.</div>
+
+      <details>
+        <summary>🏀 Apa Itu Lay-Up?</summary>
+        <p><strong>Lay-up</strong> adalah tembakan sambil melayang mendekati ring — pemain berlari, melangkah, lalu melompat dan memasukkan bola ke ring dari jarak dekat. Ini tembakan paling aman untuk mencetak angka karena dilakukan sangat dekat dengan ring.</p>
+      </details>
+
+      <div class="keybox"><h3>📌 Ingat Ini!</h3><ul>
+        <li>Chest pass: kedua tangan dari depan dada • bounce pass: bola dipantulkan ke lantai dulu • overhead pass: dari atas kepala.</li>
+        <li>Lay-up = tembakan sambil melayang mendekati ring.</li>
+        <li>Jumlah pemain bola basket dalam satu tim: <strong>5 orang</strong>.</li>
+      </ul></div>
+
+      <button class="markdone" data-mark="4">✅ Tandai Sudah Kubaca — Topik 4</button>
+      <div class="btnrow"><button class="btn ghost" data-back>⬅ Daftar Topik</button><button class="btn" data-next="5">Topik Berikutnya ▶</button></div>
+    </div>
+  </section>
+
+  <!-- ============ TOPIK 5 ============ -->
+  <section class="topic" id="t5">
+    <button class="backbtn" data-back>⬅ Kembali ke Daftar Topik</button>
+    <div class="panel">
+      <div class="mhead"><div class="num c5">5</div><div><h2>Singkatan &amp; Organisasi Olahraga</h2><p>Kepanjangan singkatan, induk organisasi, dan ajang olahraga — termasuk semua esai.</p></div></div>
+
+      <div class="explain">
+        <p>Topik ini paling banyak hafalannya — dan semua soal esai berasal dari topik ini. Tenang, kuncinya cuma mengelompokkan: <strong>singkatan umum</strong>, <strong>induk organisasi per cabang</strong>, dan <strong>ajang olahraga</strong>. Ketuk kartunya satu per satu!</p>
+      </div>
+
+      <h3 class="sec">🃏 Singkatan Umum — Ketuk untuk Membalik!</h3>
+      <div class="flipgrid">
+        <div class="flash" role="button" tabindex="0" aria-label="Kartu: PJOK">
+          <div class="flash-inner">
+            <div class="flash-face flash-front"><div class="big">PJOK</div><small>Ketuk untuk melihat kepanjangannya</small></div>
+            <div class="flash-face flash-back"><div class="big">Pendidikan Jasmani, Olahraga, dan Kesehatan 📚</div><small>Ketuk lagi untuk membalik</small></div>
+          </div>
+        </div>
+        <div class="flash" role="button" tabindex="0" aria-label="Kartu: PBB">
+          <div class="flash-inner">
+            <div class="flash-face flash-front"><div class="big">PBB</div><small>Ketuk untuk melihat kepanjangannya</small></div>
+            <div class="flash-face flash-back"><div class="big">Peraturan Baris-Berbaris 🎖️</div><small>Ketuk lagi untuk membalik</small></div>
+          </div>
+        </div>
+        <div class="flash" role="button" tabindex="0" aria-label="Kartu: P3K">
+          <div class="flash-inner">
+            <div class="flash-face flash-front"><div class="big">P3K</div><small>Ketuk untuk melihat kepanjangannya</small></div>
+            <div class="flash-face flash-back"><div class="big">Pertolongan Pertama Pada Kecelakaan 🩹</div><small>Ketuk lagi untuk membalik</small></div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="sec">🏅 Induk Organisasi Olahraga — Ketuk!</h3>
+      <div class="branches">
+        <button type="button" class="branch" data-branch="⚽ PSSI — Persatuan Sepakbola Seluruh Indonesia, induk organisasi sepak bola.">⚽ PSSI</button>
+        <button type="button" class="branch" data-branch="🏸 PBSI — Persatuan Bulutangkis Seluruh Indonesia, induk organisasi bulu tangkis.">🏸 PBSI</button>
+        <button type="button" class="branch" data-branch="🏐 PBVSI — Persatuan Bola Voli Seluruh Indonesia, induk organisasi bola voli.">🏐 PBVSI</button>
+        <button type="button" class="branch" data-branch="🏀 PERBASI — Persatuan Bola Basket Seluruh Indonesia, induk organisasi bola basket.">🏀 PERBASI</button>
+        <button type="button" class="branch" data-branch="🏃 PASI — Persatuan Atletik Seluruh Indonesia, induk organisasi atletik.">🏃 PASI</button>
+      </div>
+      <div class="branch-note">👆 Ketuk salah satu organisasi di atas untuk melihat kepanjangan dan cabang olahraganya.</div>
+      <p style="color:var(--muted)">Cara menghafal: <strong>huruf keduanya memberi petunjuk cabang</strong> — PSSI ada "S" (sepak bola), PBSI ada "B" (bulu tangkis), PBVSI ada "V" (voli), PERBASI ada "BA" (basket), PASI ada "A" (atletik).</p>
+
+      <details>
+        <summary>🇮🇩 KONI vs KOI — Apa Bedanya?</summary>
+        <ul>
+          <li><strong>KONI</strong> — Komite Olahraga Nasional Indonesia. Fokusnya olahraga di tingkat nasional Indonesia.</li>
+          <li><strong>KOI</strong> — Komite Olimpiade Indonesia. Fokusnya urusan Olimpiade — mewakili Indonesia di ajang Olimpiade.</li>
+        </ul>
+        <p>Bedakan dari huruf terakhirnya: KONI berakhiran <strong>"N" (Nasional)</strong>, KOI berakhiran <strong>"O" (Olimpiade)</strong>.</p>
+      </details>
+
+      <h3 class="sec">🌏 Ajang Olahraga — Seberapa Luas Cakupannya?</h3>
+      <div class="cols">
+        <div class="colbox">
+          <span class="tag" style="background:#FF5D5D">🇮🇩 Nasional</span>
+          <h4>PON</h4>
+          <p style="margin:0">Pekan Olahraga Nasional — tingkat <strong>nasional</strong>, pesertanya provinsi-provinsi di Indonesia.</p>
+        </div>
+        <div class="colbox">
+          <span class="tag" style="background:#2D9CDB">🌏 Asia Tenggara</span>
+          <h4>SEA Games</h4>
+          <p style="margin:0">South East Asian Games — tingkat <strong>Asia Tenggara</strong>, pesertanya negara-negara ASEAN.</p>
+        </div>
+        <div class="colbox">
+          <span class="tag" style="background:#3BB273">🌍 Dunia</span>
+          <h4>FIFA</h4>
+          <p style="margin:0">Federation Internationale de Football Association — sepak bola tingkat <strong>dunia</strong>.</p>
+        </div>
+      </div>
+
+      <details>
+        <summary>🏫 P3K dan PBB di Lingkungan Sekolah + Tiga Hal yang Dipelajari di PJOK</summary>
+        <ul>
+          <li><strong>P3K di sekolah:</strong> misalnya menolong teman yang jatuh saat olahraga — membersihkan luka dan membalutnya sebelum dibawa ke UKS.</li>
+          <li><strong>PBB di sekolah:</strong> misalnya baris-berbaris saat upacara bendera hari Senin.</li>
+          <li><strong>Tiga hal yang dipelajari dalam PJOK:</strong> pendidikan jasmani (gerak dan kebugaran), olahraga (cabang dan tekniknya), dan kesehatan (menjaga tubuh tetap sehat).</li>
+        </ul>
+        <p>Untuk soal esai dari topik ini, jawablah dengan kalimat lengkap dan runtut: tulis kepanjangannya, lalu penjelasan dan contohnya.</p>
+      </details>
+
+      <div class="keybox"><h3>📌 Ingat Ini!</h3><ul>
+        <li>PJOK = Pendidikan Jasmani, Olahraga, dan Kesehatan • PBB = Peraturan Baris-Berbaris • P3K = Pertolongan Pertama Pada Kecelakaan.</li>
+        <li>PSSI (sepak bola) • PBSI (bulu tangkis) • PBVSI (bola voli) • PERBASI (bola basket) • PASI (atletik).</li>
+        <li>KONI = Komite Olahraga Nasional Indonesia • KOI = Komite Olimpiade Indonesia.</li>
+        <li>PON = nasional • SEA Games = Asia Tenggara • FIFA = sepak bola dunia.</li>
+        <li>Semua esai berasal dari topik ini — jawab dengan kalimat lengkap dan runtut.</li>
+      </ul></div>
+
+      <button class="markdone" data-mark="5">✅ Tandai Sudah Kubaca — Topik 5</button>
+      <div class="btnrow"><button class="btn ghost" data-back>⬅ Daftar Topik</button><button class="btn" data-next="finish">🏆 Ke Checklist Akhir</button></div>
+    </div>
+  </section>
+
+  <!-- ============ FINISH ============ -->
+  <section class="topic" id="finish">
+    <button class="backbtn" data-back>⬅ Kembali ke Daftar Topik</button>
+    <div class="panel" style="text-align:center">
+      <div style="font-size:30px;letter-spacing:8px" aria-hidden="true">🎉 ⚽ 🏆 🏐 🎉</div>
+      <h2 style="font-size:clamp(28px,6vw,38px);margin-top:10px">Semua Topik Sudah Dibaca! 🏆</h2>
+      <p style="color:var(--muted);max-width:560px;margin:8px auto 0">Kamu sudah membaca penjelasan kelima topik kisi-kisi. Baca ulang bagian "Ingat Ini!" di tiap topik sebelum ujian — itu intinya. Semoga sukses di PSAS PJOK! 💪</p>
+    </div>
+    <div class="panel">
+      <h3 style="font-size:22px;margin-bottom:6px">✅ Checklist Materi Kisi-Kisi Kamu</h3>
+      <p style="color:var(--muted);margin:0 0 16px">Centang di bawah ini mengikuti topik yang sudah kamu tandai "Sudah Kubaca".</p>
+      <ul class="checklist" id="finalChecklist"></ul>
+    </div>
+    <div class="panel">
+      <h3 style="font-size:22px;margin-bottom:6px">📝 Tips Belajar di Rumah (dari Kisi-Kisi)</h3>
+      <ul style="padding-left:20px;margin:0">
+        <li style="margin:6px 0">Buat tabel hafalan gerak lokomotor, non-lokomotor, dan manipulatif lengkap dengan contohnya masing-masing.</li>
+        <li style="margin:6px 0">Hafalkan perbedaan jumlah pemain: sepak bola 11 orang, bola voli 6 orang, bola basket 5 orang.</li>
+        <li style="margin:6px 0">Buat kartu hafalan singkatan organisasi olahraga (PSSI, PBSI, PBVSI, PERBASI, PASI, KONI, KOI) beserta kepanjangan dan cabang olahraganya.</li>
+        <li style="margin:6px 0">Bedakan cakupan PON (nasional), SEA Games (Asia Tenggara), dan FIFA (sepak bola dunia).</li>
+        <li style="margin:6px 0">Hafalkan urutan fase lompat jauh gaya jongkok: awalan – tolakan – melayang – mendarat.</li>
+        <li style="margin:6px 0">Untuk soal esai, jawablah dengan kalimat lengkap dan runtut: tulis kepanjangannya, lalu penjelasan dan contohnya.</li>
+      </ul>
+      <div class="btnrow center"><button class="btn orange" data-back>🗺️ Kembali ke Daftar Topik</button></div>
+    </div>
+  </section>
+
+  <footer>Kisi-Kisi PSAS PJOK Kelas VII — penjelasan materi berdasarkan kisi-kisi resmi. Bukan soal ujian. Selamat belajar &amp; semoga sukses! 💪⚽</footer>
+</div>
+
+<script>
+(function(){
+"use strict";
+var read = {1:false,2:false,3:false,4:false,5:false};
+var TOPICS = [
+ {n:1, t:"Keterampilan Gerak", d:"Jenis gerak, aspek, gerak dasar vs spesifik, analisis gerak", emoji:"🤸"},
+ {n:2, t:"Sepak Bola", d:"Passing, stopping, dribbling, shooting — 11 pemain", emoji:"⚽"},
+ {n:3, t:"Bola Voli", d:"Passing atas, smash — 6 pemain, 25 poin per set", emoji:"🏐"},
+ {n:4, t:"Bola Basket", d:"Chest, bounce & overhead pass, lay-up — 5 pemain", emoji:"🏀"},
+ {n:5, t:"Singkatan & Organisasi Olahraga", d:"PSSI, PBSI, PBVSI, PERBASI, PASI, KONI, KOI, PON, SEA Games, FIFA", emoji:"🏅"}
+];
+function $(id){return document.getElementById(id);}
+function renderMap(){
+  var g=$("mapGrid"); g.innerHTML="";
+  TOPICS.forEach(function(m){
+    var b=document.createElement("button");
+    b.className="mcard"; b.type="button";
+    b.setAttribute("aria-label","Buka Topik "+m.n+": "+m.t);
+    b.innerHTML='<span class="num c'+m.n+'">'+m.emoji+'</span><h3>Topik '+m.n+" — "+m.t+'</h3><p>'+m.d+'</p>'+
+      '<span class="foot">'+(read[m.n]?'<span class="readtag">✓ Sudah dibaca</span>':'<span></span>')+
+      '<span class="openbtn c'+m.n+'">'+(read[m.n]?"Baca Lagi ↺":"Baca Penjelasan ▶")+'</span></span>';
+    b.addEventListener("click",function(){openTopic(m.n);});
+    g.appendChild(b);
+  });
+  var count=0; for(var k=1;k<=5;k++){if(read[k])count++;}
+  $("readCount").textContent=count;
+  $("progressFill").style.width=(count/5*100)+"%";
+  var fb=$("finishBtn");
+  fb.disabled = count<5;
+  $("finishHint").textContent = count<5 ? "Baca semua 5 topik dulu untuk membuka checklist akhirnya ya! ("+count+"/5)" : "Semua topik sudah dibaca! Ketuk tombol di atas untuk melihat checklist & tips belajar! 🎉";
+}
+function showOnly(id){
+  $("home").classList.add("hidden");
+  document.querySelectorAll(".topic").forEach(function(s){s.classList.remove("open");});
+  if(id==="home"){$("home").classList.remove("hidden");}
+  else{$(id).classList.add("open");}
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+function openTopic(n){ showOnly("t"+n); }
+document.querySelectorAll("[data-back]").forEach(function(b){
+  b.addEventListener("click",function(){renderMap();showOnly("home");});
+});
+document.querySelectorAll("[data-next]").forEach(function(b){
+  b.addEventListener("click",function(){
+    var t=b.getAttribute("data-next");
+    if(t==="finish"){renderFinish();showOnly("finish");}
+    else{openTopic(parseInt(t,10));}
+  });
+});
+function renderFinish(){
+  var ul=$("finalChecklist"); ul.innerHTML="";
+  TOPICS.forEach(function(m){
+    var li=document.createElement("li");
+    li.innerHTML='<span class="ck'+(read[m.n]?"":" no")+'">'+(read[m.n]?"✓":"○")+'</span> Topik '+m.n+" — "+m.t;
+    ul.appendChild(li);
+  });
+}
+$("finishBtn").addEventListener("click",function(){renderFinish();showOnly("finish");});
+document.querySelectorAll("[data-mark]").forEach(function(b){
+  b.addEventListener("click",function(){
+    var n=parseInt(b.getAttribute("data-mark"),10);
+    read[n]=true;
+    b.classList.add("done");
+    b.textContent="✓ Sudah Dibaca — Topik "+n;
+    b.disabled=true;
+    renderMap();
+  });
+});
+document.querySelectorAll(".flash").forEach(function(f){
+  function flip(){f.classList.toggle("flipped");}
+  f.addEventListener("click",flip);
+  f.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();flip();}});
+});
+document.querySelectorAll(".branch").forEach(function(b){
+  b.addEventListener("click",function(){
+    var parent=b.parentElement;
+    parent.querySelectorAll(".branch").forEach(function(x){x.classList.remove("sel");});
+    b.classList.add("sel");
+    var note=b.getAttribute("data-branch");
+    var target=null;
+    var sib=parent.nextElementSibling;
+    while(sib){ if(sib.classList && sib.classList.contains("branch-note")){target=sib;break;} sib=sib.nextElementSibling; }
+    if(target)target.textContent=note;
+  });
+});
+document.querySelectorAll(".flow-step").forEach(function(s){
+  s.addEventListener("click",function(){
+    var wrap=s.parentElement;
+    wrap.querySelectorAll(".flow-step").forEach(function(x){x.classList.remove("sel");});
+    s.classList.add("sel");
+    var note=s.parentElement.nextElementSibling;
+    if(note && note.classList.contains("flow-note"))note.textContent=s.getAttribute("data-flow");
+  });
+});
+document.querySelectorAll(".steps li").forEach(function(li){
+  li.addEventListener("click",function(){li.classList.toggle("open");});
+});
+document.querySelectorAll(".filepart").forEach(function(p){
+  p.addEventListener("click",function(){
+    document.querySelectorAll(".filepart").forEach(function(x){x.classList.remove("sel");});
+    p.classList.add("sel");
+    var n=$("fileNote");
+    if(n)n.textContent=p.getAttribute("data-filepart");
+  });
+});
+renderMap();
+})();
+</script>
+</body>
+</html>
